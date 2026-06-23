@@ -8,39 +8,51 @@ Hold-mode stability was evaluated using the butterfly curve method derived from 
 ---
 
 ## 1. 180nm CMOS Implementation
-At the 180nm node, the SRAM cell operates with a 1.8V supply voltage. 
+At the 180nm node, the SRAM cell operates with a 1.8V supply voltage. The butterfly curve shows wide, symmetric lobes, indicating a high Static Noise Margin (SNM) and robust bistable operation. The large separation between stable operating points provides strong immunity to DC noise perturbations.
 
-**Schematic:**
-![180nm Schematic](6t_180.jpeg)
-
-**Hold Stability (SNM):**
-The butterfly curve shows wide, symmetric lobes, indicating a high Static Noise Margin (SNM) and robust bistable operation. The large separation between stable operating points provides strong immunity to DC noise perturbations.
-![180nm SNM](6t_180_SNM.jpeg)
+<table align="center">
+  <tr>
+    <th align="center">Schematic</th>
+    <th align="center">Hold Stability (SNM)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="6t_180.jpeg" width="450"></td>
+    <td align="center"><img src="6t_180_SNM.jpeg" width="450"></td>
+  </tr>
+</table>
 
 ---
 
 ## 2. 90nm CMOS Implementation
-At the 90nm node, the supply voltage is scaled down to 1.2V.
+At the 90nm node, the supply voltage is scaled down to 1.2V. The butterfly lobes experience a visible shrinkage compared to the 180nm node. As the supply voltage decreases, the inverter gain approaches the switching region, resulting in moderate noise margins.
 
-**Schematic:**
-![90nm Schematic](6t_90.jpeg)
-
-**Hold Stability (SNM):**
-The butterfly lobes experience a visible shrinkage compared to the 180nm node. As the supply voltage decreases, the inverter gain approaches the switching region, resulting in moderate noise margins.
-![90nm SNM](6t_90_SNM.jpeg)
+<table align="center">
+  <tr>
+    <th align="center">Schematic</th>
+    <th align="center">Hold Stability (SNM)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="6t_90.jpeg" width="450"></td>
+    <td align="center"><img src="6t_90_SNM.jpeg" width="450"></td>
+  </tr>
+</table>
 
 ---
 
 ## 3. 45nm CMOS Implementation
-At the deeply scaled 45nm node, the supply voltage is further reduced to 1.0V.
+At the deeply scaled 45nm node, the supply voltage is further reduced to 1.0V. The butterfly curve reveals extreme compression of the lobes. While bistable operation is preserved, the diminished SNM demonstrates how reduced voltage headroom and enhanced short-channel effects impose substantial limits on hold robustness and reliable data retention.
 
-**Schematic:**
-![45nm Schematic](6t_45.jpeg)
-
-**Hold Stability (SNM):**
-The butterfly curve reveals extreme compression of the lobes. While bistable operation is preserved, the diminished SNM demonstrates how reduced voltage headroom and enhanced short-channel effects impose substantial limits on hold robustness and reliable data retention.
-![45nm SNM](6t_45_SNM.jpeg)
+<table align="center">
+  <tr>
+    <th align="center">Schematic</th>
+    <th align="center">Hold Stability (SNM)</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="6t_45.jpeg" width="450"></td>
+    <td align="center"><img src="6t_45_SNM.jpeg" width="450"></td>
+  </tr>
+</table>
 
 ---
 ## Conclusion
-The analysis visually confirms that as supply voltage scales down from 1.8V to 1.0V, the butterfly lobe width and corresponding SNM decrease monotonically. This highlights voltage scaling as the dominant factor dictating hold stability degradation in deeply scaled technologies.
+The analysis visually confirms that as supply voltage scales down from 1.8V to 1.0V, the butterfly lobe width and corresponding SNM decrease monotonically. This highlights voltage scaling as the dominant factor dictating hold stability degradation in deeply scaled technologies.inant factor dictating hold stability degradation in deeply scaled technologies.
